@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Junior Care | BeautySpot Luxury</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <a href="index.html" class="logo">BeautySpot</a>
+        <div class="nav-links">
+            <a href="index.html" class="link-hover">Home</a>
+            <div class="dropdown">
+                <a href="#" class="link-hover dropbtn">Categories</a>
+                <div class="dropdown-content">
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+                    <a href="kids.html">Kids</a>
+                </div>
+            </div>
+            <a href="index.html#contact" class="link-hover">Contact Us</a>
+        </div>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Category Hero -->
+        <header class="category-hero section-padding"
+            style="background: #fdfcfb; color: var(--color-text); text-align: center; padding-top: 180px;">
+            <div class="container">
+                <span class="eyebrow">For the Next Generation</span>
+                <h1 class="section-heading">Gentle <span class="highlight">Junior</span> Rituals</h1>
+                <p class="body-text" style="max-width: 600px; margin: 0 auto;">Patience, care, and playful premium style
+                    for our youngest patrons.</p>
+            </div>
+        </header>
+
+        <!-- Services Grid -->
+        <section class="services section-padding">
+            <div class="container">
+                <div class="service-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px;">
+
+                    <!-- Service 1: Junior Haircut & Styling -->
+                    <div class="service-card" data-name="Junior Haircut & Styling" data-price="₹950"
+                        data-duration="45 min"
+                        data-desc="A gentle and attentive haircutting experience designed to make children feel comfortable and stylish.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZydOkQuzy1cLNLI9nw358rV8uCwes0cY-1A&s"
+                                alt="Junior Haircut & Styling"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Junior
+                            Haircut & Styling</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Classic Care</p>
+                    </div>
+
+                    <!-- Service 2: Kids Hair Spa -->
+                    <div class="service-card" data-name="Kids Hair Spa" data-price="₹1,100" data-duration="40 min"
+                        data-desc="Gentle hair nourishment and scalp care designed specifically for children's delicate hair.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4yAOAOlbmPOGgleczQfF7FAXEmZH9xb9Smw&s"
+                                alt="Kids Hair Spa"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Kids Hair
+                            Spa</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Hair Nourishment</p>
+                    </div>
+
+                    <!-- Service 3: Playful Braids & Beads -->
+                    <div class="service-card" data-name="Playful Braids & Beads" data-price="₹1,100"
+                        data-duration="60 min"
+                        data-desc="Creative and secure braiding rituals using skin-safe materials and gentle techniques.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://s3-media0.fl.yelpcdn.com/bphoto/-ZOWudcZxR2GjrHfFdeCeA/348s.jpg"
+                                alt="Playful Braids & Beads"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Playful
+                            Braids & Beads</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Creative Ritual</p>
+                    </div>
+
+                    <!-- Service 4: Gentle Face Massage -->
+                    <div class="service-card" data-name="Gentle Face Massage" data-price="₹850" data-duration="25 min"
+                        data-desc="Soothing facial massage using hypoallergenic products for relaxation and skin care.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://media.istockphoto.com/id/1279345122/photo/masseur-doing-face-massage-to-child.jpg?s=612x612&w=0&k=20&c=d_ELN_bA7-PWOGFxFrNds4n2-RmXOP-ZzIy2zzlWVe4="
+                                alt="Gentle Face Massage"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Gentle Face
+                            Massage</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Soft Touch</p>
+                    </div>
+
+                    <!-- Service 5: Kids Manicure Fun -->
+                    <div class="service-card" data-name="Kids Manicure Fun" data-price="₹600" data-duration="30 min"
+                        data-desc="Fun hand grooming with choice of vibrant non-toxic colors or clean buffing.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTkyMlNUzWoyQFf5DjZubEeOrc45ZOmpSuWw&s"
+                                alt="Kids Manicure Fun"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Kids
+                            Manicure Fun</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Mini Boutique</p>
+                    </div>
+
+                    <!-- Service 6: Relaxing Kids Massage -->
+                    <div class="service-card" data-name="Relaxing Kids Massage" data-price="₹950" data-duration="30 min"
+                        data-desc="Gentle therapeutic massage to help children relax and unwind.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://www.suddenlyslimmer.com/wp-content/uploads/2021/09/massage-therapy-for-kids-phoenix.jpg"
+                                alt="Relaxing Kids Massage"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Relaxing
+                            Kids Massage</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Calm & Comfort</p>
+                    </div>
+
+                    <!-- Service 7: Junior Pedicure -->
+                    <div class="service-card" data-name="Junior Pedicure" data-price="₹750" data-duration="35 min"
+                        data-desc="Gentle foot care and grooming designed for children's comfort.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVVOgeJ8beGl4jX0jZZfDIH_Ehvy3RCGNi3g&s"
+                                alt="Junior Pedicure"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Junior
+                            Pedicure</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Foot Care</p>
+                    </div>
+
+                    <!-- Service 8: Kids Facial Treatment -->
+                    <div class="service-card" data-name="Kids Facial Treatment" data-price="₹1,250"
+                        data-duration="40 min"
+                        data-desc="Gentle cleansing and moisturizing facial designed for young skin.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReFaBsU-Wf8XTo0fIhECOtlXRfnmW5F5e1Gg&s"
+                                alt="Kids Facial Treatment"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Kids Facial
+                            Treatment</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Skin Care</p>
+                    </div>
+
+                    <!-- Service 9: Kids Spa Party Package -->
+                    <div class="service-card" data-name="Kids Spa Party Package" data-price="₹4,500"
+                        data-duration="120 min"
+                        data-desc="Complete spa party experience for birthdays and special celebrations.">
+                        <div class="card-img-wrapper"
+                            style="height: 400px; overflow: hidden; border-radius: 4px; margin-bottom: 20px;">
+                            <img src="https://media.istockphoto.com/id/877027382/photo/kids-spa-birthday-party.jpg?s=612x612&w=0&k=20&c=-c7FzCq0wVALT9wSX02ZVq2VWcWT5XUPXCWH0Jd9s-U="
+                                alt="Kids Spa Party Package"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <h3 class="card-title"
+                            style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 5px;">Kids Spa
+                            Party Package</h3>
+                        <p class="card-meta"
+                            style="font-size: 0.85rem; color: var(--color-accent); letter-spacing: 0.1em; text-transform: uppercase;">
+                            Party Fun</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Modal -->
+        <div id="serviceModal" class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <span class="modal-eyebrow">Service Details</span>
+                <h2 class="modal-title">Treatment Name</h2>
+                <div class="modal-meta">
+                    <span class="modal-price">₹--</span>
+                    <span class="modal-duration">-- min</span>
+                </div>
+                <p class="modal-desc">Description text goes here.</p>
+                <p class="modal-stats">Booked by 8 members</p>
+                <a href="#" class="modal-book-btn">Book Appointment</a>
+            </div>
+        </div>
+
+        <!-- Booking Form Popup -->
+        <div id="bookingFormModal" class="modal-overlay">
+            <div class="modal-content" style="max-width: 450px;">
+                <button class="booking-form-close">&times;</button>
+                <span class="modal-eyebrow">Complete Your Booking</span>
+                <h2 class="modal-title" id="bookingServiceName">Service Name</h2>
+
+                <form id="bookingForm" style="margin-top: 30px;">
+                    <div class="form-group">
+                        <label for="customerName">Full Name *</label>
+                        <input type="text" id="customerName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number *</label>
+                        <input type="tel" id="customerPhone" required placeholder="Enter your phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date *</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Appointment Time *</label>
+                        <select id="appointmentTime" required>
+                            <option value="">Select time</option>
+                            <option value="09:00 AM">09:00 AM</option>
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="11:00 AM">11:00 AM</option>
+                            <option value="12:00 PM">12:00 PM</option>
+                            <option value="01:00 PM">01:00 PM</option>
+                            <option value="02:00 PM">02:00 PM</option>
+                            <option value="03:00 PM">03:00 PM</option>
+                            <option value="04:00 PM">04:00 PM</option>
+                            <option value="05:00 PM">05:00 PM</option>
+                            <option value="06:00 PM">06:00 PM</option>
+                            <option value="07:00 PM">07:00 PM</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="modal-book-btn" style="width: 100%; margin-top: 20px;">Book
+                        Appointment</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section-padding">
+        <div class="container">
+            <div class="center-text">
+                <div class="logo large" style="font-size: 2.5rem; margin-bottom: 1rem;">BeautySpot</div>
+                <p style="opacity: 0.6; margin-bottom: 2rem;">Caring for the future.</p>
+                <p>&copy; 2026 BeautySpot Junior.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+
+</html>
